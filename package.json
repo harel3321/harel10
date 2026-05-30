@@ -1,0 +1,7 @@
+{
+  "name": "signature-return-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "פונקציית שרת זעירה שמקבלת PDF חתום ושולחת אותו במייל לבעל המסמך",
+  "engines": { "node": ">=18" }
+}
